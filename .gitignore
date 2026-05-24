@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+
+# OpenCV build artifacts
+opencv/build/
+opencv_install/
+
+# Compiled binaries
+*.o
+*.out
+my_program
+puzzle_solver/puzzle_solver
+
+# IDE files
+.vscode/
+.DS_Store
+
+# dSYM debug symbol files
+*.dSYM/
